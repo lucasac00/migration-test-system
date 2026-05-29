@@ -83,10 +83,12 @@ openstack server add floating ip web-server <YOUR_NEW_FLOATING_IP>
 sudo ip route add <YOUR_NEW_FLOATING_IP> dev br-ex
 ```
 11. Access your VM
+```
 ssh -i ~/.ssh/openstack_key ubuntu@172.18.15.127
 ```
 
 E1) How to find subnet range
+
 Step 1: SSH into one of your OpenStack VMs
 Connect to your controller or compute node using its public IP.
 
